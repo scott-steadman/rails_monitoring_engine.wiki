@@ -8,9 +8,7 @@ using the following format:
    '???'
 }
 ```
-A successful result will return a 200 status code the following JSON:
-
-```{"result": "OK"}```
+A successful result will return a 200 status code with no data.
 
 A 500 status code and an [Error](/ss/rails_monitoring_engine/wiki/Error) will be returned otherwise.
 
