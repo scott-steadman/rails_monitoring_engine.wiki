@@ -14,3 +14,6 @@ An Error is a JSON encoding of a ruby Error instance and will look like this:
 }
 
 ```
+
+# Relevant Issues
+- [9](/ss/rails_monitoring_engine/issues/9)
